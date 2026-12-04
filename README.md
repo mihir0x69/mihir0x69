@@ -1,5 +1,5 @@
 <p align="center">
   <a href="https://mihirrr.com" target="_blank">
-    <img src="https://github.com/user-attachments/assets/58441f1b-c827-4d1b-a3b3-3763c8b4867d" alt="card" width="512"/>
+    <img alt="card" width="512" src="https://github.com/user-attachments/assets/5325c25b-4c18-4443-b2e5-1d20c2fa4edc" />
   </a>
 </p>
